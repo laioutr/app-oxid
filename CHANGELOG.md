@@ -1,6 +1,20 @@
 # Changelog
 
 
+## v0.1.7
+
+[compare changes](https://github.com/laioutr/app-oxid/compare/v0.1.6...v0.1.7)
+
+### 🏡 Chore
+
+- Update dependencies ([95ade1e](https://github.com/laioutr/app-oxid/commit/95ade1e))
+- **release:** V0.1.6 ([6ccd1e1](https://github.com/laioutr/app-oxid/commit/6ccd1e1))
+- **playground:** Drop @pinia/nuxt from the playground modules ([#5](https://github.com/laioutr/app-oxid/pull/5))
+
+### ❤️ Contributors
+
+- Sebastian Langer <sebastian.langer@laioutr.com>
+
 ## v0.1.6
 
 [compare changes](https://github.com/laioutr/app-oxid/compare/v0.1.5...v0.1.6)
